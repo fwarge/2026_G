@@ -7,7 +7,7 @@ srcDirs: []
 virtualFolder:
   name: <virtual_root>
   files:
-    - path: ../readme.txt
+    - path: ../README.md
   folders:
     - name: Application
       files: []
